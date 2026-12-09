@@ -31,6 +31,8 @@ Please email <daveho@cs.jhu.edu> if you need to get access to Courselore.
 
 ## News
 
+* **Dec 9** — You may submit Assignment 5 Milestone 2 by 11 pm on
+  Saturday, December 12th, without penalty or use of late hours.
 * **Nov 16** — We will *not* require code walkthroughs for Assignment 4.
 * **Nov 16** — [Assignment 5](assign/assign05.html) has two milestones, due
   Tuesday, Dec 1st and Friday, Dec 11th, respectively. Note that late hours

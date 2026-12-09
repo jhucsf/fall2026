@@ -10,7 +10,7 @@ is worth 1/6 of the assignments grade for the course, the same as
 **Due:**
 
 * Milestone 1 due **Tues Dec 1st** by 11pm
-* Milestone 2 due **Fri Dec 11th** by 11pm (no late hours allowed)
+* Milestone 2 due **Sat Dec 12th** by 11pm (no late hours allowed)
 
 Note that you may **not** use late hours on Milestone 2.
 Please plan accordingly.
