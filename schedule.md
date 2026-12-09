@@ -68,6 +68,6 @@ Nov 30 | [Thread synchronization](lectures/lecture30-public.pdf), [synch.zip (ex
 Dec 2 | [Parallelism, concurrency issues](lectures/lecture31-public.pdf), [synch2.zip (example code)](lectures/synch2.zip) | *CSAPP* 12.6–12.7 | 
 Dec 4 | [Concurrency with processes](lectures/lecture32-public.pdf), [mp_webserver.zip (example code)](lectures/mp_webserver.zip) | *CSAPP* 12.1 | 
 Dec 7 | [Concurrency with I/O multiplexing](lectures/lecture33-public.pdf), [iomux.zip (example code)](lectures/iomux.zip) | *CSAPP* 12.2 | 
-Dec 9 | [Bonus Topics](lectures/lecture34-public.pdf) |  | 
+Dec 9 | [Bonus Topics](lectures/lecture34-public.pdf), [bonus.zip (example code)](lectures/bonus.zip) |  | 
 Dec 11 | Exam 3 review session |  | [A5](assign/assign05.html) MS2 due
 Dec 18 | **Exam 3**, 9 am, Gilman 50 |  | 
